@@ -1,0 +1,10 @@
+#SCRON --cpus-per-task=4
+#SCRON --mem=64GB
+#SCRON --job-name=detect_language
+#SCRON --output=/home/oyilmazel_umass_edu/lang_detect/out/detect_language_%j.out
+#SCRON -t 07:00:00
+#SCRON --partition=gpu
+#SCRON --gres=gpu:1
+#SCRON -C vram32
+
+0 */8 * * * /home/oyilmazel_umass_edu/lang_detect/scron_detect.sh
